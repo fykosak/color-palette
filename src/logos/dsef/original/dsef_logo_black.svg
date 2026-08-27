@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   id="Layer_1"
+   data-name="Layer 1"
+   viewBox="0 0 1222.72 250"
+   version="1.1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <style id="style">
+      .cls-logo {
+        fill: #000;
+      }
+    </style>
+  </defs>
+  <g id="g1">
+    <text
+       xml:space="preserve"
+       style="font-size:220px;line-height:1.4;font-family:'Neuzeit Grotesk';fill:#000;fill-opacity:1;stroke-width:8.25;font-stretch:normal"
+       x="322.04007"
+       y="198.17976"
+       id="text13"><tspan
+         id="tspan13"
+         x="322.04007"
+         y="198.17976"
+         style="font-style:normal;font-variant:normal;font-weight:normal"
+         ><tspan id="logo-text" style="font-style:normal;font-variant:normal;font-weight:900;font-stretch:normal;font-family:'Neuzeit Grotesk';-inkscape-font-specification:'Neuzeit Grotesk Heavy'"
+            >DSEF</tspan><tspan id="logo-year">2025</tspan></tspan></text>
+     <g
+        id="g11"
+        transform="translate(-0.33)">
+       <polygon
+          class="cls-logo"
+          points="159.11,145.7 141.12,145.7 143.08,151.31 161.06,151.31 " />
+       <polygon
+          class="cls-logo"
+          points="151.88,124.97 133.89,124.97 135.85,130.58 153.83,130.58 " />
+       <polygon
+          class="cls-logo"
+          points="83.73,187.18 104.21,187.18 110.7,109.84 " />
+       <polygon
+          class="cls-logo"
+          points="166.34,166.44 148.35,166.44 150.31,172.05 168.3,172.05 " />
+       <path
+          class="cls-logo"
+          d="m 0.33,0 v 250 h 250 V 0 Z m 61.01,181.38 v -0.16 L 45.07,164.95 V 141.72 L 61.34,125.45 V 93.31 l -3.37,-10.1 h 30.29 l -3.37,10.1 v 32.14 l 2.63,2.63 -18.58,53.3 H 61.33 Z M 72.56,195.12 110.7,85.74 V 64.99 l -4.49,-10.1 h 44.87 l -4.49,10.1 v 20.75 l 38.14,109.38 H 72.54 Z m 129.66,-76.57 v 58.34 l -4.49,4.49 h -9.37 l -25.43,-72.92 h 42.65 l -3.37,10.1 z" />
+     </g>
+  </g>
+</svg>
